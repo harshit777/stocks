@@ -1,55 +1,55 @@
-[08:17:20] Training start — 10 symbols, 180 days, 5 CV folds
-[08:17:20] 
+[12:55:15] Training start — 10 symbols, 180 days, 5 CV folds
+[12:55:15] 
 ── RELIANCE ──
-[08:17:22]   Fetched 8915 5m candles for RELIANCE
-[08:17:26]   [RELIANCE] trades=19 win=63.2% net_pnl=₹+78.05 expectancy=₹+4.11 max_dd=₹34.42 sharpe=31.25 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.015, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:26]   Features: 19 samples, 12 profitable / 7 loss
-[08:17:26] 
+[12:55:17]   Fetched 8957 5m candles for RELIANCE
+[12:55:21]   [RELIANCE] trades=12 win=50.0% net_pnl=₹-0.50 expectancy=₹-0.04 max_dd=₹39.91 sharpe=-0.52 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:21]   Features: 12 samples, 6 profitable / 6 loss
+[12:55:21] 
 ── TCS ──
-[08:17:27]   Fetched 8915 5m candles for TCS
-[08:17:30]   [TCS] trades=21 win=61.9% net_pnl=₹+324.92 expectancy=₹+15.47 max_dd=₹43.54 sharpe=62.09 params={'buy_threshold': 0.25, 'sell_threshold': 0.8, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:30]   Features: 21 samples, 13 profitable / 8 loss
-[08:17:30] 
+[12:55:22]   Fetched 8957 5m candles for TCS
+[12:55:26]   [TCS] trades=24 win=54.2% net_pnl=₹+295.49 expectancy=₹+12.31 max_dd=₹60.55 sharpe=46.77 params={'buy_threshold': 0.25, 'sell_threshold': 0.8, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:26]   Features: 24 samples, 13 profitable / 11 loss
+[12:55:26] 
 ── INFY ──
-[08:17:32]   Fetched 8915 5m candles for INFY
-[08:17:35]   [INFY] trades=20 win=80.0% net_pnl=₹+234.20 expectancy=₹+11.71 max_dd=₹16.15 sharpe=107.85 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:35]   Features: 20 samples, 16 profitable / 4 loss
-[08:17:35] 
+[12:55:28]   Fetched 8957 5m candles for INFY
+[12:55:32]   [INFY] trades=22 win=77.3% net_pnl=₹+247.37 expectancy=₹+11.24 max_dd=₹16.15 sharpe=106.29 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:32]   Features: 22 samples, 17 profitable / 5 loss
+[12:55:32] 
 ── HDFCBANK ──
-[08:17:36]   Fetched 8915 5m candles for HDFCBANK
-[08:17:40]   [HDFCBANK] trades=7 win=57.1% net_pnl=₹+10.48 expectancy=₹+1.50 max_dd=₹13.50 sharpe=19.85 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:40] 
+[12:55:33]   Fetched 8957 5m candles for HDFCBANK
+[12:55:37]   [HDFCBANK] trades=6 win=66.7% net_pnl=₹+11.22 expectancy=₹+1.87 max_dd=₹9.68 sharpe=23.04 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:37] 
 ── ICICIBANK ──
-[08:17:41]   Fetched 8915 5m candles for ICICIBANK
-[08:17:45]   [ICICIBANK] trades=6 win=33.3% net_pnl=₹+30.38 expectancy=₹+5.06 max_dd=₹14.39 sharpe=38.86 params={'buy_threshold': 0.25, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:45] 
+[12:55:39]   Fetched 8957 5m candles for ICICIBANK
+[12:55:42]   [ICICIBANK] trades=6 win=33.3% net_pnl=₹+30.38 expectancy=₹+5.06 max_dd=₹14.39 sharpe=38.86 params={'buy_threshold': 0.25, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:42] 
 ── SBIN ──
-[08:17:46]   Fetched 8915 5m candles for SBIN
-[08:17:49]   [SBIN] trades=9 win=44.4% net_pnl=₹-14.19 expectancy=₹-1.58 max_dd=₹20.49 sharpe=-35.12 params={'buy_threshold': 0.15, 'sell_threshold': 0.8, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:49] 
+[12:55:44]   Fetched 8957 5m candles for SBIN
+[12:55:48]   [SBIN] trades=9 win=44.4% net_pnl=₹-15.25 expectancy=₹-1.69 max_dd=₹20.49 sharpe=-37.83 params={'buy_threshold': 0.15, 'sell_threshold': 0.8, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:48] 
 ── AXISBANK ──
-[08:17:51]   Fetched 8915 5m candles for AXISBANK
-[08:17:54]   [AXISBANK] trades=9 win=66.7% net_pnl=₹+35.79 expectancy=₹+3.98 max_dd=₹17.37 sharpe=36.35 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:54] 
+[12:55:50]   Fetched 8957 5m candles for AXISBANK
+[12:55:54]   [AXISBANK] trades=9 win=66.7% net_pnl=₹+35.79 expectancy=₹+3.98 max_dd=₹17.37 sharpe=36.35 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:54] 
 ── WIPRO ──
-[08:17:56]   Fetched 8915 5m candles for WIPRO
-[08:17:59]   [WIPRO] trades=17 win=52.9% net_pnl=₹+154.02 expectancy=₹+9.06 max_dd=₹38.42 sharpe=57.93 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:17:59]   Features: 17 samples, 9 profitable / 8 loss
-[08:17:59] 
+[12:55:55]   Fetched 8957 5m candles for WIPRO
+[12:55:59]   [WIPRO] trades=16 win=43.8% net_pnl=₹+91.04 expectancy=₹+5.69 max_dd=₹38.42 sharpe=36.48 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:55:59]   Features: 16 samples, 7 profitable / 9 loss
+[12:55:59] 
 ── LT ──
-[08:18:00]   Fetched 8915 5m candles for LT
-[08:18:04]   [LT] trades=6 win=50.0% net_pnl=₹-17.49 expectancy=₹-2.92 max_dd=₹60.04 sharpe=-17.79 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:18:04] 
+[12:56:00]   Fetched 8957 5m candles for LT
+[12:56:04]   [LT] trades=5 win=40.0% net_pnl=₹-32.87 expectancy=₹-6.57 max_dd=₹21.12 sharpe=-39.30 params={'buy_threshold': 0.15, 'sell_threshold': 0.85, 'stop_loss_pct': 0.02, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:56:04] 
 ── BAJFINANCE ──
-[08:18:05]   Fetched 8915 5m candles for BAJFINANCE
-[08:18:09]   [BAJFINANCE] trades=23 win=39.1% net_pnl=₹+21.67 expectancy=₹+0.94 max_dd=₹85.42 sharpe=8.64 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.015, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
-[08:18:09]   Features: 23 samples, 9 profitable / 14 loss
-[08:18:09] 
-Total samples: 100 | positive rate: 59.0%
-[08:18:09] 
+[12:56:05]   Fetched 8957 5m candles for BAJFINANCE
+[12:56:09]   [BAJFINANCE] trades=23 win=30.4% net_pnl=₹-5.58 expectancy=₹-0.24 max_dd=₹85.42 sharpe=-2.27 params={'buy_threshold': 0.15, 'sell_threshold': 0.75, 'stop_loss_pct': 0.015, 'target_pct': 0.02, 'trailing_stop_activation': 0.01, 'trailing_stop_distance': 0.008, 'max_hold_candles': 45, 'min_profit_margin': 0.007, 'risk_reward_min': 1.0, 'max_position_pct': 0.15, 'capital': 10000.0}
+[12:56:09]   Features: 23 samples, 7 profitable / 16 loss
+[12:56:09] 
+Total samples: 97 | positive rate: 51.5%
+[12:56:09] 
 Walk-forward CV (5 folds):
-[08:18:09]   fold 1: acc=0.562 auc=0.500 prec=0.562 rec=1.000  (train=20, test=16)
-[08:18:10]   fold 2: acc=0.750 auc=0.500 prec=0.750 rec=1.000  (train=36, test=16)
-[08:18:10]   fold 3: acc=0.750 auc=0.795 prec=0.800 rec=0.923  (train=52, test=16)
-[08:18:11]   fold 4: acc=0.312 auc=0.545 prec=0.312 rec=1.000  (train=68, test=16)
-[08:18:11]   fold 5: acc=0.562 auc=0.698 prec=0.500 rec=1.000  (train=84, test=16)
+[12:56:10]   fold 1: acc=0.625 auc=0.500 prec=0.625 rec=1.000  (train=17, test=16)
+[12:56:10]   fold 2: acc=0.625 auc=0.500 prec=0.625 rec=1.000  (train=33, test=16)
+[12:56:10]   fold 3: acc=0.688 auc=0.473 prec=0.688 rec=1.000  (train=49, test=16)
+[12:56:11]   fold 4: acc=0.312 auc=0.250 prec=0.182 rec=0.500  (train=65, test=16)
+[12:56:11]   fold 5: acc=0.500 auc=0.500 prec=0.400 rec=0.667  (train=81, test=16)

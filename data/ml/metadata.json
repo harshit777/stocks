@@ -1,6 +1,6 @@
 {
   "model_version": 1,
-  "trained_at": "2026-12-02T08:18:12.283622",
+  "trained_at": "2026-12-03T12:56:12.419166",
   "symbols": [
     "RELIANCE",
     "TCS",
@@ -14,62 +14,18 @@
     "BAJFINANCE"
   ],
   "lookback_days": 180,
-  "n_samples": 100,
-  "positive_rate": 0.59,
-  "cv_accuracy_mean": 0.5875,
-  "cv_accuracy_std": 0.1611,
-  "cv_auc_mean": 0.6077,
-  "cv_precision": 0.585,
-  "cv_recall": 0.9846,
+  "n_samples": 97,
+  "positive_rate": 0.5155,
+  "cv_accuracy_mean": 0.55,
+  "cv_accuracy_std": 0.1335,
+  "cv_auc_mean": 0.4445,
+  "cv_precision": 0.5039,
+  "cv_recall": 0.8333,
   "feature_importances": {},
   "backtest_summaries": [
     {
       "symbol": "RELIANCE",
-      "candles": 8915,
-      "best_params": {
-        "buy_threshold": 0.15,
-        "sell_threshold": 0.85,
-        "stop_loss_pct": 0.015,
-        "target_pct": 0.02,
-        "trailing_stop_activation": 0.01,
-        "trailing_stop_distance": 0.008,
-        "max_hold_candles": 45,
-        "min_profit_margin": 0.007,
-        "risk_reward_min": 1.0,
-        "max_position_pct": 0.15,
-        "capital": 10000.0
-      },
-      "oos_net_pnl": 78.05,
-      "oos_win_rate": 0.631578947368421,
-      "oos_trades": 19,
-      "oos_sharpe": 31.249,
-      "oos_expectancy": 4.1079
-    },
-    {
-      "symbol": "TCS",
-      "candles": 8915,
-      "best_params": {
-        "buy_threshold": 0.25,
-        "sell_threshold": 0.8,
-        "stop_loss_pct": 0.02,
-        "target_pct": 0.02,
-        "trailing_stop_activation": 0.01,
-        "trailing_stop_distance": 0.008,
-        "max_hold_candles": 45,
-        "min_profit_margin": 0.007,
-        "risk_reward_min": 1.0,
-        "max_position_pct": 0.15,
-        "capital": 10000.0
-      },
-      "oos_net_pnl": 324.92,
-      "oos_win_rate": 0.6190476190476191,
-      "oos_trades": 21,
-      "oos_sharpe": 62.087,
-      "oos_expectancy": 15.4724
-    },
-    {
-      "symbol": "INFY",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.75,
@@ -83,15 +39,59 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 234.2,
-      "oos_win_rate": 0.8,
-      "oos_trades": 20,
-      "oos_sharpe": 107.851,
-      "oos_expectancy": 11.71
+      "oos_net_pnl": -0.5,
+      "oos_win_rate": 0.5,
+      "oos_trades": 12,
+      "oos_sharpe": -0.524,
+      "oos_expectancy": -0.0417
+    },
+    {
+      "symbol": "TCS",
+      "candles": 8957,
+      "best_params": {
+        "buy_threshold": 0.25,
+        "sell_threshold": 0.8,
+        "stop_loss_pct": 0.02,
+        "target_pct": 0.02,
+        "trailing_stop_activation": 0.01,
+        "trailing_stop_distance": 0.008,
+        "max_hold_candles": 45,
+        "min_profit_margin": 0.007,
+        "risk_reward_min": 1.0,
+        "max_position_pct": 0.15,
+        "capital": 10000.0
+      },
+      "oos_net_pnl": 295.49,
+      "oos_win_rate": 0.5416666666666666,
+      "oos_trades": 24,
+      "oos_sharpe": 46.773,
+      "oos_expectancy": 12.3121
+    },
+    {
+      "symbol": "INFY",
+      "candles": 8957,
+      "best_params": {
+        "buy_threshold": 0.15,
+        "sell_threshold": 0.75,
+        "stop_loss_pct": 0.02,
+        "target_pct": 0.02,
+        "trailing_stop_activation": 0.01,
+        "trailing_stop_distance": 0.008,
+        "max_hold_candles": 45,
+        "min_profit_margin": 0.007,
+        "risk_reward_min": 1.0,
+        "max_position_pct": 0.15,
+        "capital": 10000.0
+      },
+      "oos_net_pnl": 247.37,
+      "oos_win_rate": 0.7727272727272727,
+      "oos_trades": 22,
+      "oos_sharpe": 106.287,
+      "oos_expectancy": 11.2441
     },
     {
       "symbol": "HDFCBANK",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.85,
@@ -105,15 +105,15 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 10.48,
-      "oos_win_rate": 0.5714285714285714,
-      "oos_trades": 7,
-      "oos_sharpe": 19.849,
-      "oos_expectancy": 1.4971
+      "oos_net_pnl": 11.22,
+      "oos_win_rate": 0.6666666666666666,
+      "oos_trades": 6,
+      "oos_sharpe": 23.042,
+      "oos_expectancy": 1.87
     },
     {
       "symbol": "ICICIBANK",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.25,
         "sell_threshold": 0.75,
@@ -135,7 +135,7 @@
     },
     {
       "symbol": "SBIN",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.8,
@@ -149,15 +149,15 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": -14.19,
+      "oos_net_pnl": -15.25,
       "oos_win_rate": 0.4444444444444444,
       "oos_trades": 9,
-      "oos_sharpe": -35.116,
-      "oos_expectancy": -1.5767
+      "oos_sharpe": -37.825,
+      "oos_expectancy": -1.6944
     },
     {
       "symbol": "AXISBANK",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.75,
@@ -179,7 +179,7 @@
     },
     {
       "symbol": "WIPRO",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.85,
@@ -193,15 +193,15 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 154.02,
-      "oos_win_rate": 0.5294117647058824,
-      "oos_trades": 17,
-      "oos_sharpe": 57.929,
-      "oos_expectancy": 9.06
+      "oos_net_pnl": 91.04,
+      "oos_win_rate": 0.4375,
+      "oos_trades": 16,
+      "oos_sharpe": 36.484,
+      "oos_expectancy": 5.69
     },
     {
       "symbol": "LT",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.85,
@@ -215,15 +215,15 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": -17.49,
-      "oos_win_rate": 0.5,
-      "oos_trades": 6,
-      "oos_sharpe": -17.786,
-      "oos_expectancy": -2.915
+      "oos_net_pnl": -32.87,
+      "oos_win_rate": 0.4,
+      "oos_trades": 5,
+      "oos_sharpe": -39.3,
+      "oos_expectancy": -6.574
     },
     {
       "symbol": "BAJFINANCE",
-      "candles": 8915,
+      "candles": 8957,
       "best_params": {
         "buy_threshold": 0.15,
         "sell_threshold": 0.75,
@@ -237,13 +237,13 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 21.67,
-      "oos_win_rate": 0.391304347826087,
+      "oos_net_pnl": -5.58,
+      "oos_win_rate": 0.30434782608695654,
       "oos_trades": 23,
-      "oos_sharpe": 8.636,
-      "oos_expectancy": 0.9422
+      "oos_sharpe": -2.271,
+      "oos_expectancy": -0.2426
     }
   ],
-  "training_seconds": 51.9,
+  "training_seconds": 57.0,
   "model_path": "data/ml/model.joblib"
 }
