@@ -331,5 +331,14 @@
     "cv_precision": 0.4625,
     "cv_recall": 0.6841,
     "positive_rate": 0.54
+  },
+  {
+    "trained_at": "2026-12-08T00:05:05.282703",
+    "n_samples": 95,
+    "cv_accuracy_mean": 0.5867,
+    "cv_auc_mean": 0.5458,
+    "cv_precision": 0.5457,
+    "cv_recall": 0.8357,
+    "positive_rate": 0.5368
   }
 ]
