@@ -1,6 +1,6 @@
 {
   "model_version": 1,
-  "trained_at": "2026-12-08T00:05:05.282703",
+  "trained_at": "2026-12-08T22:06:43.002056",
   "symbols": [
     "RELIANCE",
     "TCS",
@@ -14,13 +14,13 @@
     "BAJFINANCE"
   ],
   "lookback_days": 180,
-  "n_samples": 95,
-  "positive_rate": 0.5368,
-  "cv_accuracy_mean": 0.5867,
-  "cv_accuracy_std": 0.1293,
-  "cv_auc_mean": 0.5458,
-  "cv_precision": 0.5457,
-  "cv_recall": 0.8357,
+  "n_samples": 94,
+  "positive_rate": 0.5532,
+  "cv_accuracy_mean": 0.6,
+  "cv_accuracy_std": 0.1116,
+  "cv_auc_mean": 0.5122,
+  "cv_precision": 0.5756,
+  "cv_recall": 0.881,
   "feature_importances": {},
   "backtest_summaries": [
     {
@@ -237,13 +237,13 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 8.3,
-      "oos_win_rate": 0.34615384615384615,
-      "oos_trades": 26,
-      "oos_sharpe": 2.893,
-      "oos_expectancy": 0.3192
+      "oos_net_pnl": 18.0,
+      "oos_win_rate": 0.4,
+      "oos_trades": 25,
+      "oos_sharpe": 6.431,
+      "oos_expectancy": 0.72
     }
   ],
-  "training_seconds": 38.5,
+  "training_seconds": 36.7,
   "model_path": "data/ml/model.joblib"
 }
