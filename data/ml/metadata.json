@@ -1,6 +1,6 @@
 {
   "model_version": 1,
-  "trained_at": "2026-12-16T04:53:45.992484",
+  "trained_at": "2026-12-16T20:05:03.796135",
   "symbols": [
     "RELIANCE",
     "TCS",
@@ -14,13 +14,13 @@
     "BAJFINANCE"
   ],
   "lookback_days": 180,
-  "n_samples": 109,
-  "positive_rate": 0.5413,
-  "cv_accuracy_mean": 0.5222,
-  "cv_accuracy_std": 0.1912,
-  "cv_auc_mean": 0.507,
-  "cv_precision": 0.4237,
-  "cv_recall": 0.6643,
+  "n_samples": 116,
+  "positive_rate": 0.5172,
+  "cv_accuracy_mean": 0.5474,
+  "cv_accuracy_std": 0.193,
+  "cv_auc_mean": 0.5238,
+  "cv_precision": 0.5162,
+  "cv_recall": 0.77,
   "feature_importances": {},
   "backtest_summaries": [
     {
@@ -39,11 +39,11 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": -7.85,
-      "oos_win_rate": 0.5,
+      "oos_net_pnl": -20.93,
+      "oos_win_rate": 0.4,
       "oos_trades": 10,
-      "oos_sharpe": -8.552,
-      "oos_expectancy": -0.785
+      "oos_sharpe": -22.489,
+      "oos_expectancy": -2.093
     },
     {
       "symbol": "TCS",
@@ -61,17 +61,17 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 140.93,
-      "oos_win_rate": 0.5909090909090909,
-      "oos_trades": 22,
-      "oos_sharpe": 34.131,
-      "oos_expectancy": 6.4059
+      "oos_net_pnl": 179.02,
+      "oos_win_rate": 0.6190476190476191,
+      "oos_trades": 21,
+      "oos_sharpe": 47.939,
+      "oos_expectancy": 8.5248
     },
     {
       "symbol": "INFY",
       "candles": 8906,
       "best_params": {
-        "buy_threshold": 0.25,
+        "buy_threshold": 0.15,
         "sell_threshold": 0.75,
         "stop_loss_pct": 0.02,
         "target_pct": 0.02,
@@ -83,11 +83,11 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 217.12,
+      "oos_net_pnl": 194.52,
       "oos_win_rate": 0.8095238095238095,
       "oos_trades": 21,
-      "oos_sharpe": 101.907,
-      "oos_expectancy": 10.339
+      "oos_sharpe": 92.935,
+      "oos_expectancy": 9.2629
     },
     {
       "symbol": "HDFCBANK",
@@ -149,11 +149,11 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": -6.08,
-      "oos_win_rate": 0.6666666666666666,
-      "oos_trades": 6,
-      "oos_sharpe": -20.223,
-      "oos_expectancy": -1.0133
+      "oos_net_pnl": -36.23,
+      "oos_win_rate": 0.42857142857142855,
+      "oos_trades": 7,
+      "oos_sharpe": -80.78,
+      "oos_expectancy": -5.1757
     },
     {
       "symbol": "AXISBANK",
@@ -171,19 +171,19 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 18.0,
-      "oos_win_rate": 0.42857142857142855,
+      "oos_net_pnl": 5.03,
+      "oos_win_rate": 0.35714285714285715,
       "oos_trades": 14,
-      "oos_sharpe": 14.143,
-      "oos_expectancy": 1.2857
+      "oos_sharpe": 3.963,
+      "oos_expectancy": 0.3593
     },
     {
       "symbol": "WIPRO",
       "candles": 8906,
       "best_params": {
         "buy_threshold": 0.15,
-        "sell_threshold": 0.85,
-        "stop_loss_pct": 0.02,
+        "sell_threshold": 0.75,
+        "stop_loss_pct": 0.015,
         "target_pct": 0.02,
         "trailing_stop_activation": 0.01,
         "trailing_stop_distance": 0.008,
@@ -193,11 +193,11 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 77.45,
-      "oos_win_rate": 0.47058823529411764,
-      "oos_trades": 17,
-      "oos_sharpe": 34.345,
-      "oos_expectancy": 4.5559
+      "oos_net_pnl": 38.16,
+      "oos_win_rate": 0.4074074074074074,
+      "oos_trades": 27,
+      "oos_sharpe": 10.839,
+      "oos_expectancy": 1.4133
     },
     {
       "symbol": "LT",
@@ -237,13 +237,13 @@
         "max_position_pct": 0.15,
         "capital": 10000.0
       },
-      "oos_net_pnl": 67.9,
-      "oos_win_rate": 0.4,
-      "oos_trades": 25,
-      "oos_sharpe": 27.79,
-      "oos_expectancy": 2.716
+      "oos_net_pnl": 85.99,
+      "oos_win_rate": 0.43478260869565216,
+      "oos_trades": 23,
+      "oos_sharpe": 38.392,
+      "oos_expectancy": 3.7387
     }
   ],
-  "training_seconds": 50.8,
+  "training_seconds": 52.0,
   "model_path": "data/ml/model.joblib"
 }
